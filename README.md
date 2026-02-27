@@ -1,5 +1,3 @@
-[![MasterHead](https://www.google.com/search?q=big+data+analyst&sca_esv=8910885c1c2cfd19&udm=2&biw=1366&bih=651&sxsrf=ANbL-n6m8cqopk4eG9y8dpqaPmYgOnZKow%3A1772230009190&ei=eRWiaYqoC6TOxc8PhLecgA8&oq=&gs_lp=Egtnd3Mtd2l6LWltZyIAKgIIADIKECMYJxjJAhjqAjIKECMYJxjJAhjqAjIKECMYJxjJAhjqAjIKECMYJxjJAhjqAjIKECMYJxjJAhjqAjIKECMYJxjJAhjqAjIKECMYJxjJAhjqAjIKECMYJxjJAhjqAjIKECMYJxjJAhjqAjIKECMYJxjJAhjqAkigBlAAWABwAXgAkAEAmAEAoAEAqgEAuAEByAEA-AEBmAIBoAIQqAIKmAMQkgcBMaAHALIHALgHAMIHAzMtMcgHDoAIAA&sclient=gws-wiz-img#sv=CAMSVhoyKhBlLXlzSzFMZ2VXV0JZaGJNMg55c0sxTGdlV1dCWWhiTToOeWVWVURHZDB4c285Vk0gBCocCgZtb3NhaWMSEGUteXNLMUxnZVdXQlloYk0YADABGAcg36W0ggIwAkoIEAIYAiACKAI)
-
 <h1 align="center">Hi 👋, I'm Arife Yıldız</h1>
 <h3 align="center">A passionate Big Data Analyst Student from Türkiye</h3>
 
